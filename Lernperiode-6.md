@@ -217,9 +217,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] Ich werde heute mindestens 2 Lernvideos zu C# anschauen und die wichtigsten Punkte notieren.
-- [ ] ich werde ein C#-Programm mit mindestens 3 Klassen erstellen und erfolgreich ausführen.
-- [ ] ich werde 5 Übungen zu Listen (List) lösen und die Ergebnisse dokumentieren.
+- [x] Ich werde heute mindestens 2 Lernvideos zu C# anschauen und die wichtigsten Punkte notieren.
+- [x] ich werde ein C#-Programm mit mindestens 3 Klassen erstellen und erfolgreich ausführen.
+- [x] ich werde 5 Übungen zu Listen (List) lösen und die Ergebnisse dokumentieren.
 
 
 #### Tagesreflexion
@@ -230,8 +230,9 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
-
+Heute habe ich an meinen Lernzielen im Bereich C# gearbeitet. Zuerst habe ich mindestens zwei Lernvideos angeschaut und dabei die wichtigsten Inhalte notiert. Dadurch konnte ich mein Verständnis für die Programmiersprache verbessern und neue Konzepte kennenlernen.
+Zum Schluss habe ich fünf Übungen zum Thema Listen (List) erstellt (Mit AI) und diese dann gelöst und die Ergebnisse dokumentiert. Dadurch habe ich gelernt, wie Listen erstellt, bearbeitet und ausgewertet werden.
+Insgesamt habe ich alle gesetzten Ziele erreicht. Besonders hilfreich war die praktische Anwendung der Inhalte, da ich dadurch mein Verständnis vertiefen konnte. Für die Zukunft möchte ich weiterhin regelmässig üben und auch komplexere Programme entwickeln.
 
 ### Planung 11.12.2026
 <!--
@@ -244,9 +245,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [ ] Ich werde 10 Übungen zu Arrays lösen und die Lösungen dokumentieren.
+- [ ] Ich werde 5 Bugs in meinem Code selbstständig finden und beheben und die Lösungen dokumentieren.
+- [ ] Ich werde 5 Methoden mit Parametern und Rückgabewerten erstellen und in meinem Programm verwenden.
 
 
 #### Tagesreflexion
