@@ -245,9 +245,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] Ich werde 10 Übungen zu Arrays lösen und die Lösungen dokumentieren.
-- [ ] Ich werde 5 Bugs in meinem Code selbstständig finden und beheben und die Lösungen dokumentieren.
-- [ ] Ich werde 5 Methoden mit Parametern und Rückgabewerten erstellen und in meinem Programm verwenden.
+- [x] Ich werde 10 Übungen zu Arrays lösen und die Lösungen dokumentieren.
+- [x] Ich werde 5 Bugs in meinem Code selbstständig finden und beheben und die Lösungen dokumentieren.
+- [x] Ich werde 5 Methoden mit Parametern und Rückgabewerten erstellen und in meinem Programm verwenden.
 
 
 #### Tagesreflexion
@@ -258,7 +258,12 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
+Heute habe ich an C# gearbeitet. Ich habe 10 Übungen zu Arrays gelöst und dabei gelernt, wie man Daten besser speichert und verwendet.
+
+Ausserdem habe ich 5 Fehler in meinem Code gefunden und selbst behoben. Dadurch verstehe ich meinen Code jetzt besser.
+2 beispiele: Ich habe vergessen, den richtigen Array-Index zu verwenden, wodurch ein Fehler entstand.
+Ich habe einen falschen Rückgabewert in einer Methode zurückgegeben und musste den Fehler korrigieren.
+Ich habe auch 5 Methoden mit Parametern und Rückgabewerten erstellt und in meinem Programm verwendet. Insgesamt war ich produktiv und konnte meine Programmierkenntnisse verbessern.
 
 
 ### Planung 18.12.2026
@@ -272,9 +277,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [ ] Ich werde 8 Übungen zu Methoden und Klassen lösen und dokumentieren.
+- [ ] Ich werde mindestens 3 Lernvideos zu C# anschauen und die wichtigsten Punkte notieren.
+- [ ] Ich werde ein Programm mit mindestens 4 Klassen erstellen und fehlerfrei ausführen.
 
 
 #### Tagesreflexion
